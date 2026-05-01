@@ -104,7 +104,7 @@ cp .env.example .env
 ```
 
 ```env
-VITE_API_BASE_URL=http://localhost:5678/webhook
+VITE_API_BASE_URL=tu_localhost_aqui
 VITE_API_KEY=tu_api_key_aqui
 ```
 
@@ -114,7 +114,7 @@ VITE_API_KEY=tu_api_key_aqui
 docker compose --env-file .env up -d
 ```
 
-n8n estará disponible en `http://localhost:5678`
+n8n estará disponible en `localhost`
 
 ### 5. Ejecutar el frontend
 
@@ -122,7 +122,7 @@ n8n estará disponible en `http://localhost:5678`
 npm run dev
 ```
 
-La app estará disponible en `http://localhost:5173`
+La app estará disponible en `localhost`
 
 ---
 
